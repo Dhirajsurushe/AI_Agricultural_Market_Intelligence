@@ -115,7 +115,7 @@ a date column can support market comparisons but not trend analysis or forecasti
 Add genuine screenshots of the dashboard here after loading and validating an authorized
 source dataset. No screenshots or sample results are included because no dataset was
 available during implementation.
-<img width="1891" height="893" alt="image" src="https://github.com/user-attachments/assets/782590b7-0fe8-4f02-8998-5a446de16335" />
+
 <img width="1891" height="893" alt="Screenshot 2026-12-28 195508" src="https://github.com/user-attachments/assets/29dd7cff-ccca-49fe-97d4-901d39b140a6" />
 
 
